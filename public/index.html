@@ -6,7 +6,10 @@
 header,footer{display:flex;justify-content:space-between;align-items:center;padding:.6rem 1rem;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#8fd8ae}
 header a,footer a{color:#8fd8ae;text-decoration:none}main{flex:1;display:flex;flex-direction:column;align-items:center;padding:0 1rem;gap:.5rem}
 h1{font-size:1rem;margin:.2rem 0;letter-spacing:.08em}
-#comment{width:min(680px,94vw);min-height:7.5rem;text-align:center;transition:opacity .45s}
+#comment{width:min(680px,94vw);height:12.5rem;flex:none;overflow:hidden;display:flex;gap:.6rem;align-items:flex-start;text-align:left;transition:opacity .45s;padding:.4rem .2rem}
+#comment .nut{font-size:1.6rem;line-height:1.2;flex:none}
+#comment .body{flex:1;min-width:0}
+#comment .quote{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 #comment.fade{opacity:0}
 #comment .date{color:#8fd8ae;font-size:.85rem;letter-spacing:.1em}
 #comment .quote{font-size:1.15rem;line-height:1.45;margin:.35rem 0}
@@ -16,20 +19,19 @@ h1{font-size:1rem;margin:.2rem 0;letter-spacing:.08em}
 .blip{cursor:pointer}.blip text{font-size:15px;text-anchor:middle;dominant-baseline:central}
 .blip circle{fill:rgba(20,60,38,.55);stroke:#2e7d4f}
 .blip.on circle{fill:#ffd75e;stroke:#fff;stroke-width:2}
+.blip .inner{transition:transform .35s;transform-box:fill-box;transform-origin:center}
+.blip.on .inner{transform:scale(1.65)}
 .blip.on text{filter:drop-shadow(0 0 6px #ffd75e)}
-#tag{position:absolute;pointer-events:none;background:rgba(4,24,14,.92);border:1px solid #ffd75e;color:#fff;border-radius:.5rem;padding:.35rem .6rem;max-width:240px;font-size:.75rem;opacity:0;transition:opacity .45s;z-index:5}
-#tag.show{opacity:1}#tag b{color:#ffd75e}
 #wrap{position:relative}
 dialog{background:#0a1f14;color:#d8f3e3;border:1px solid #2e7d4f;border-radius:1rem;max-width:min(640px,92vw);max-height:86vh;overflow:auto}
 dialog::backdrop{background:rgba(0,0,0,.7)}dialog h2{font-size:1.05rem}dialog .q{font-style:italic}
 dialog button{float:right;background:none;border:1px solid #2e7d4f;color:#bff0d2;border-radius:999px;padding:.2rem .8rem;cursor:pointer}
 </style></head><body>
 <header><a href="/">Bucklerfamily.estate</a><span>That Old Chestnut</span><a class="cw-parcel-link" href="/parcels/" data-parcel-slot="37" data-parcel-of="59">37 of 59</a></header>
-<main><h1>🌰 That Old Chestnut</h1>
-<section id="comment" aria-live="polite"><div class="date"></div><p class="quote">…</p><div class="src"></div><button id="more" type="button">Read more</button></section>
-<div id="wrap"><svg id="radar" viewBox="0 0 600 600" role="img" aria-label="Radar of incoming reply emails"></svg><div id="tag"></div></div>
+<main>
+<section id="comment" aria-live="polite"><span class="nut" aria-hidden="true">🌰</span><div class="body"><div class="date"></div><p class="quote">…</p><div class="src"></div><button id="more" type="button">Read more</button></div></section>
+<div id="wrap"><svg id="radar" viewBox="0 0 600 600" role="img" aria-label="Radar of incoming reply emails"></svg></div>
 </main>
-<footer><span>FOI / EIR replies, line by line</span><span id="count"></span></footer>
 <dialog id="modal"><button id="close" type="button">Close</button><div id="mbody"></div></dialog>
 <script>
 const $=s=>document.querySelector(s), svg=$('#radar'), NS='http://www.w3.org/2000/svg';
@@ -57,22 +59,16 @@ function show(i,user){
   c.querySelector('.quote').textContent='“'+short(f.negative_quote||cur.title,180)+'”';
   c.querySelector('.src').textContent=f.institution||'';
   c.classList.remove('fade')},user?60:450);
- document.querySelectorAll('.blip').forEach(b=>b.classList.toggle('on',b.dataset.id===cur.id));
- const g=document.querySelector(`.blip[data-id="${cur.id}"]`),tag=$('#tag');
- if(g){const r=g.getBoundingClientRect(),w=$('#wrap').getBoundingClientRect();
-  tag.innerHTML='<b>'+esc(cur.date.display||'Undated')+'</b> · '+esc(f.institution||'')+'<br>'+esc(short(f.negative_quote||'',90));
-  tag.style.left=Math.min(w.width-250,Math.max(0,r.left-w.left+18))+'px';
-  tag.style.top=Math.max(0,r.top-w.top-10)+'px';tag.classList.add('show');}
+ document.querySelectorAll('.blip').forEach(b=>{const on=b.dataset.id===cur.id;b.classList.toggle('on',on);b.querySelector('text').textContent=on?'📩':'✉️'});
 }
 function cycle(){clearInterval(timer);timer=setInterval(()=>{if(!modalOpen)show(idx+1)},8400)}
 function pause(){clearInterval(timer);clearTimeout(resume);resume=setTimeout(()=>{if(!modalOpen){show(idx+1);cycle()}},5000)}
 fetch('_db/view.json').then(r=>r.json()).then(d=>{
  recs=(d.chestnuts||[]).slice().sort((a,b)=>(b.date.sort||'').localeCompare(a.date.sort||''));
- $('#count').textContent=recs.length+' chestnuts';
  recs.forEach((r,i)=>{const a=(i/recs.length)*Math.PI*2-Math.PI/2,rad=110+(i%3)*62;
   const x=300+rad*Math.cos(a),y=300+rad*Math.sin(a);
   const g=mk('g',{class:'blip','data-id':r.id,tabindex:0,role:'button','aria-label':(r.finding||{}).institution||r.id,transform:`translate(${x} ${y})`});
-  g.appendChild(mk('circle',{r:17}));const t=mk('text',{});t.textContent='✉️';g.appendChild(t);
+  const inner=mk('g',{class:'inner'});inner.appendChild(mk('circle',{r:17}));const t=mk('text',{});t.textContent='✉️';inner.appendChild(t);g.appendChild(inner);
   const pick=()=>{show(recs.indexOf(r),true);pause()};
   g.addEventListener('click',pick);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')pick()});
   svg.appendChild(g)});
@@ -90,4 +86,7 @@ $('#more').onclick=()=>{if(!cur)return;const f=cur.finding||{};
  $('#mbody').innerHTML=h;modalOpen=true;clearInterval(timer);$('#modal').showModal()};
 $('#close').onclick=()=>$('#modal').close();
 $('#modal').addEventListener('close',()=>{modalOpen=false;pause()});
+// remove injected promo lines
+const purge=()=>document.querySelectorAll('a').forEach(a=>{if(/E-books|New records by email/.test(a.textContent)){const p=a.parentElement;a.remove();if(p&&!p.textContent.trim())p.remove()}});
+purge();setTimeout(purge,800);setTimeout(purge,2500);
 </script></body></html>
