@@ -44,6 +44,8 @@ def pick(d, *keys):
 
 def gate_quote(q, held):
     if not q: return ""
+    if str(q).startswith("[quote held back"):
+        held.append("a word on the site's banned list"); return str(q)
     q = URLISH.sub("[web address removed]", str(q).strip())
     why = ("a word on the site's banned list" if BANNED.search(q) else
            "contact details" if PRIVATE.search(q) else
@@ -99,7 +101,7 @@ def to_record(a, today):
     if not re.match(r"^TOC-[A-Z0-9-]+$", rid): return None
     title = ("%s · reply of %s" % (f["institution"] or "Institution", neg_date or "date not yet read"))[:200]
     rec = {"id": rid, "kind": "foi_finding", "title": title,
-           "date": {"display": neg_date, "sort": neg_date or None, "precision": "day" if len(neg_date) == 10 else "unknown"},
+           "date": {"display": neg_date, "sort": (neg_date[:10] if re.match(r"^\d{4}-\d{2}-\d{2}", neg_date) else None), "precision": "day" if len(neg_date) == 10 else ("range" if re.match(r"^\d{4}-\d{2}-\d{2} to ", neg_date) else "unknown")},
            "provenance": {"holder": f["institution"], "reference": "Correspondence held on file (not published)", "date": neg_date},
            "scope": {"disposition": "in_scope"},
            "evidence": [e for e in (a.get("evidence_ids") or a.get("evidence") or []) if re.match(r"^(EV|MR|CC)-", str(e))],
