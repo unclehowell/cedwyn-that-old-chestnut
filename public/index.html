@@ -64,7 +64,7 @@ function show(i,user){
   tag.style.left=Math.min(w.width-250,Math.max(0,r.left-w.left+18))+'px';
   tag.style.top=Math.max(0,r.top-w.top-10)+'px';tag.classList.add('show');}
 }
-function cycle(){clearInterval(timer);timer=setInterval(()=>{if(!modalOpen)show(idx+1)},4200)}
+function cycle(){clearInterval(timer);timer=setInterval(()=>{if(!modalOpen)show(idx+1)},8400)}
 function pause(){clearInterval(timer);clearTimeout(resume);resume=setTimeout(()=>{if(!modalOpen){show(idx+1);cycle()}},5000)}
 fetch('_db/view.json').then(r=>r.json()).then(d=>{
  recs=(d.chestnuts||[]).slice().sort((a,b)=>(b.date.sort||'').localeCompare(a.date.sort||''));
