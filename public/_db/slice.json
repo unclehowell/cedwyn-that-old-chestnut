@@ -1,0 +1,1283 @@
+{
+ "webapp": "that-old-chestnut",
+ "route": "https://bucklerfamily.estate/that-old-chestnut/",
+ "mirror": "https://unclehowell.github.io/cedwyn-that-old-chestnut/",
+ "central_database": "catalogue records; chestnuts are kind foi_finding in data/core/records/foi-chestnuts.json",
+ "slice_rule": "Only the FOI/EIR reply findings this page shows, whole, plus the central catalogue records they cite. No private correspondence, no officer names, no CRM.",
+ "sync": "Symlink-type: chestnut_sync.py regenerates view.json from the centre; this script fingerprints each record. A fingerprint that differs from the centre flags the slice stale and the flywheel re-syncs. Nothing is copied by hand.",
+ "raid_rebuild": "Each record stored whole with id + fingerprint; union of all webapp slices deduplicated by id + fingerprint rebuilds the central catalogue.",
+ "source_generated": "2026-12-19T17:00:23Z",
+ "counts": {
+  "chestnuts": 25,
+  "cited_catalogue_records": 18,
+  "chestnuts_without_evidence_link": [
+   "TOC-L12",
+   "TOC-L16"
+  ]
+ },
+ "records": [
+  {
+   "id": "TOC-F01",
+   "fingerprint": "718b0097ed6f197622f11c3e5b05dd0311adf6f64b7f394904bdd20bec05bd7f",
+   "record": {
+    "id": "TOC-F01",
+    "title": "Amgueddfa Cymru – Museum Wales · reply of 2026-08-25",
+    "date": {
+     "display": "2026-08-25",
+     "sort": "2026-08-25",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Amgueddfa Cymru – Museum Wales",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-08-25"
+    },
+    "evidence": [
+     "EV-0295",
+     "EV-0298"
+    ],
+    "finding": {
+     "class": "clear",
+     "institution": "Amgueddfa Cymru – Museum Wales",
+     "negative_date": "2026-08-25",
+     "positive_date": "2026-09-22",
+     "months_elapsed": 0.9,
+     "email_volume": "5:11",
+     "negative_quote": "Accordingly, under section 1(1)(a) of the Freedom of Information Act 2000, our response is that Amgueddfa Cymru does not hold the requested information. For completeness, our searches identified records relating to other archaeological finds from Church Farm, Llandough and to other archaeological discoveries recorded at Great House Farm (Ty Mawr), Llandough.",
+     "positive_quote": "We have identified a number of records relating to archaeological discoveries recorded at Great House Farm and Church Farm, both at Llandough. These records were identified during searches undertaken in connection with the earlier request but were not considered to fall within the scope of that request, which concerned a specific reported discovery.",
+     "positive_nature": "(a) new — records disclosed for the first time (2026-09-22)",
+     "trigger": "Re-scoped fresh request (FOI 2026-032) after internal review of FOI 2026-024 / chasing",
+     "disclosure_type": "(a) new — records disclosed for the first time",
+     "conduct": "The 25 Aug \"not held\" reply itself admitted searches had found other archaeological records at the farms; they were withheld as out of scope and only disclosed four weeks later on a new request. On 12 Oct the museum confirmed it holds no recorded basis for the exclusion: In relation to your request for the recorded basis on which records were treated as outside the scope of FOI 2026-024, Amgueddfa Cymru does not hold a separate search log, file note, internal note or other recorded document setting out the rationale for that assessment. No separate record of that as",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "scope narrowing (\"not considered to fall within the scope of that request\")",
+       "statute": "FOIA s.1(1) & s.16 duty to advise; s.45 Code of Practice (objective reading of requests)",
+       "note": ""
+      },
+      {
+       "term": "not held",
+       "statute": "FOIA s.1(1)(a)",
+       "note": ""
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-F02",
+   "fingerprint": "438bdf0de1519cfcf72fe98cc756f871d97896eb5384be9246b9706f9cef9605",
+   "record": {
+    "id": "TOC-F02",
+    "title": "Historic England · reply of 2026-10-21",
+    "date": {
+     "display": "2026-10-21",
+     "sort": "2026-10-21",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Historic England",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-10-21"
+    },
+    "evidence": [
+     "EV-0375"
+    ],
+    "finding": {
+     "class": "clear",
+     "institution": "Historic England",
+     "negative_date": "2026-10-21",
+     "positive_date": "2026-10-27",
+     "months_elapsed": 0.2,
+     "email_volume": "1:2",
+     "negative_quote": "Following a search of our paper and electronic records I can confirm that, under the exception contained within Regulation 12(4)(a) of the EIR, I am unable to provide you with anything on this occasion, as we do not hold any information that falls within the scope of your request. Transferred to RCAHMW on 12 January 2018.",
+     "positive_quote": "Yes, a letter of transfer to RCAHMW dated 12 January 2018 (attached) 1.",
+     "positive_nature": "(a) new — transfer letter of 12 Jan 2018 disclosed (2026-10-27)",
+     "trigger": "Internal review / EIR reconsideration (reg 11) citing the precise transfer date (nomenclature supplement)",
+     "disclosure_type": "(a) new — transfer letter of 12 Jan 2018 disclosed",
+     "conduct": "The same 21 Oct reply that invoked reg 12(4)(a) recorded the 12 Jan 2018 transfer (\"Transferred to RCAHMW on 12 January 2018\"); the covering letter was produced within six days of challenge.",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "Regulation 12(4)(a) — \"do not hold any information\"",
+       "statute": "EIR reg 12(4)(a)",
+       "note": ""
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-F03",
+   "fingerprint": "61cf23851096027333241327033e8dbcaeb61a59adc2b00ea46de24c3a227544",
+   "record": {
+    "id": "TOC-F03",
+    "title": "Vale of Glamorgan Council · reply of 2026-06-02",
+    "date": {
+     "display": "2026-06-02",
+     "sort": "2026-06-02",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Vale of Glamorgan Council",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-06-02"
+    },
+    "evidence": [
+     "EV-0460"
+    ],
+    "finding": {
+     "class": "clear",
+     "institution": "Vale of Glamorgan Council",
+     "negative_date": "2026-06-02",
+     "positive_date": "2026-09-11",
+     "months_elapsed": 3.3,
+     "email_volume": "7:12",
+     "negative_quote": "At this stage, we would like to clarify that the Vale of Glamorgan Council does not hold records relating to this historic legal matter.",
+     "positive_quote": "Service areas have reverted, and further historical documentation has been found. Unfortunately, we are still sifting through it to determine its relevance to your request.",
+     "positive_nature": "pending — documentation found, not yet disclosed or assessed (2026-09-11)",
+     "trigger": "Chasing / internal review challenging adequacy of searches",
+     "disclosure_type": "pending — documentation found, not yet disclosed or assessed",
+     "conduct": "Between the not-held reply and the admission, the council applied reg 6(1)(b) (\"publicly available\") on 7 Jul. The 11 Sep letter admits further historical documentation was found once service areas were re-asked; no substantive disclosure is recorded since.",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "not held",
+       "statute": "EIR reg 12(4)(a)",
+       "note": ""
+      },
+      {
+       "term": "\"information already publicly available and easily accessible by other means\"",
+       "statute": "EIR reg 6(1)(b)",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-F04",
+   "fingerprint": "9b0e20a451e0d0b996e09a0402dd2b051b24ec7ee6fdf0045543458bcfadf6d7",
+   "record": {
+    "id": "TOC-F04",
+    "title": "Heneb (Historic Environment Record) · reply of 2026-05-22",
+    "date": {
+     "display": "2026-05-22",
+     "sort": "2026-05-22",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Heneb (Historic Environment Record)",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-05-22"
+    },
+    "evidence": [
+     "EV-0371",
+     "EV-0372"
+    ],
+    "finding": {
+     "class": "borderline",
+     "institution": "Heneb (Historic Environment Record)",
+     "negative_date": "2026-05-22",
+     "positive_date": "2026-10-06",
+     "months_elapsed": 4.5,
+     "email_volume": "6:12",
+     "negative_quote": "Heneb is not subject to FOI requests as we are a Limited company.",
+     "positive_quote": "Following its digitisation, it is now freely available online via the Archwilio website via record 02038s.",
+     "positive_nature": "(b) made public during the request — the HER case: the source file was digitised and published on Archwilio after the request and before the reply, which then answered \"freely available\" (2026-10-06)",
+     "trigger": "Formal request for the HER source file (8 Sep 2026) after the May refusal",
+     "disclosure_type": "(b) made public during the request — the HER case: the source file was digitised and published on Archwilio after the request and before the reply, which then answered \"freely available\"",
+     "conduct": "The source file was withheld on a corporate-status ground in May; after a fresh request it was published and the reply relied on its new public availability. A physical search then confirmed \"no further information is held within the HER source file\" (14 Oct).",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "\"not subject to FOI requests as we are a Limited company\"",
+       "statute": "FOIA s.3 / Sch 1; EIR reg 2(2)(c)–(d) (bodies with public administrative functions or under public-authority control)",
+       "note": ""
+      },
+      {
+       "term": "\"freely available online\"",
+       "statute": "EIR reg 6(1)(b) / FOIA s.21",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-F05",
+   "fingerprint": "e4415ab6fcbf32eb69a1a5670196f260a47700040524d55333a69b2cfb591bb1",
+   "record": {
+    "id": "TOC-F05",
+    "title": "Welsh Government / Cadw · reply of 2026-02-25",
+    "date": {
+     "display": "2026-02-25",
+     "sort": "2026-02-25",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Welsh Government / Cadw",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-02-25"
+    },
+    "evidence": [
+     "EV-0488",
+     "EV-0489"
+    ],
+    "finding": {
+     "class": "borderline",
+     "institution": "Welsh Government / Cadw",
+     "negative_date": "2026-02-25",
+     "positive_date": "2026-05-21",
+     "months_elapsed": 2.8,
+     "email_volume": "2:4",
+     "negative_quote": "However, I must inform you that much of the content in your correspondence falls outside the scope of Cadw’s work.",
+     "positive_quote": "I have searched our electronic records relating to Great House Farm and Barn and I can confirm they were assessed and rejected for listing in the 1988 community survey of Llandough. I have attached two photos, dated 29 July 1988.",
+     "positive_nature": "(a) new — two 29 July 1988 survey photographs and the 1988 listing-assessment outcome (2026-05-21)",
+     "trigger": "Formal FOI request (ATISN 27021) naming the property and listing survey (nomenclature supplement)",
+     "disclosure_type": "(a) new — two 29 July 1988 survey photographs and the 1988 listing-assessment outcome",
+     "conduct": "An \"outside our scope\" answer in February; Cadw's own electronic records held the 1988 assessment and photographs, disclosed in May once the request named them.",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "\"falls outside the scope of Cadw's work\"",
+       "statute": "remit deflection; FOIA s.1(1) / s.16 advice duty",
+       "note": ""
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-F06",
+   "fingerprint": "c053a2a4cbb9469e1160f30ee6427b18d058832732280727c9b2479f8ae57759",
+   "record": {
+    "id": "TOC-F06",
+    "title": "The National Archives · reply of 2026-02-18",
+    "date": {
+     "display": "2026-02-18",
+     "sort": "2026-02-18",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "The National Archives",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-02-18"
+    },
+    "evidence": [
+     "EV-0442"
+    ],
+    "finding": {
+     "class": "borderline",
+     "institution": "The National Archives",
+     "negative_date": "2026-02-18",
+     "positive_date": "2026-03-03",
+     "months_elapsed": 0.4,
+     "email_volume": "3:7",
+     "negative_quote": "The National Archives does not hold any records relating to your enquiry.",
+     "positive_quote": "Unfortunately, apart from the pre-war survey returns The National Archives has only the only information recorded on-line MDR, and the following entry appears most pertinent to your enquiry held at the Glamorgan Archives: court book, with other manors D/D B M/3 for 1884-1937 held at Glamorgan Archives. The Bute Estate Archives held at the Glamorgan Archive Service are catalogued under collection reference DB: Bute, Glamorgan Estate The only physical source we hold is a paper copy of the catalogue of 370 pages of the ‘Stuart family, Marquesses of Bute Archives: manorial records and estate papers, mainly rel to Glamorgan and Monmouthshire estates’ deposited at the National Library of Wales (NLW) in July 1950 (Ref.",
+     "positive_nature": "(b) already public — catalogue references (Glamorgan Archives D/D B M/3; Bute estate DB) and a paper catalogue copy held by TNA (2026-03-03)",
+     "trigger": "Preservation notice and chasing",
+     "disclosure_type": "(b) already public — catalogue references (Glamorgan Archives D/D B M/3; Bute estate DB) and a paper catalogue copy held by TNA",
+     "conduct": "A flat \"does not hold any records\" became, two weeks later, specific references and an admission that TNA holds a 370-page paper catalogue copy.",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "\"does not hold any records relating to your enquiry\"",
+       "statute": "FOIA s.1(1)(a)",
+       "note": ""
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-F07",
+   "fingerprint": "35eaab554f1c5c4f70dc6f3c81e34fa416c391b5b22f29ca04053acfad8d6f24",
+   "record": {
+    "id": "TOC-F07",
+    "title": "RCAHMW (Royal Commission) · reply of 2026-09-29",
+    "date": {
+     "display": "2026-09-29",
+     "sort": "2026-09-29",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "RCAHMW (Royal Commission)",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-09-29"
+    },
+    "evidence": [
+     "EV-0432"
+    ],
+    "finding": {
+     "class": "borderline",
+     "institution": "RCAHMW (Royal Commission)",
+     "negative_date": "2026-09-29",
+     "positive_date": "2026-10-26",
+     "months_elapsed": 0.9,
+     "email_volume": "5:8",
+     "negative_quote": "[29 Sep reply states no letters or records on the site exist in registered files — body not captured verbatim; see source message]",
+     "positive_quote": "With regard to point 2, and taking as starting point, as you note, that no further information is held beyond the archive catalogue: a) This information is not held. b) The ‘plans’ included in Archive Numbers 6048943 (Investigator's notes for Great House Farm, Llandough, including sketch plan showing periods of construction by Howard H.",
+     "positive_nature": "(b) already catalogued — archive no. 6048943 investigator's notes with sketch plan, identified on challenge (2026-10-26)",
+     "trigger": "Chasing / follow-up questions",
+     "disclosure_type": "(b) already catalogued — archive no. 6048943 investigator's notes with sketch plan, identified on challenge",
+     "conduct": "Plans within a catalogued archive item were identified only after follow-up.",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "\"not held\"",
+       "statute": "EIR reg 12(4)(a)",
+       "note": ""
+      },
+      {
+       "term": "appropriate limit (raised in the request)",
+       "statute": "FOIA s.12",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-F08",
+   "fingerprint": "eb49b6d38dd7488240aba9428d2933b73b6a88fa9ec24dfe6fc848cf956c12d8",
+   "record": {
+    "id": "TOC-F08",
+    "title": "Glamorgan Archives · reply of 2026-02-20",
+    "date": {
+     "display": "2026-02-20",
+     "sort": "2026-02-20",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Glamorgan Archives",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-02-20"
+    },
+    "evidence": [
+     "EV-0324"
+    ],
+    "finding": {
+     "class": "borderline",
+     "institution": "Glamorgan Archives",
+     "negative_date": "2026-02-20",
+     "positive_date": "2026-02-23",
+     "months_elapsed": 0.1,
+     "email_volume": "1:2",
+     "negative_quote": "The original catalogues and cards were not retained.",
+     "positive_quote": "If items are withdrawn from the collection, a record will be kept on file here at the Archives recording when the item was withdrawn and who withdrew it.",
+     "positive_nature": "(a) new — existence of a withdrawal record (when and by whom) (2026-02-23)",
+     "trigger": "Follow-up question",
+     "disclosure_type": "(a) new — existence of a withdrawal record (when and by whom)",
+     "conduct": "A \"not retained\" answer was followed within three days by confirmation that a withdrawal record (date and person) is kept — not yet requested or disclosed.",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "\"not retained\"",
+       "statute": "records-destruction answer; FOIA s.1(1)(a), s.46 Code (records management)",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L01",
+   "fingerprint": "5d2ca9bc81c39143de8768c3a76e46b08334f146b9f740616af9798c85a9f609",
+   "record": {
+    "id": "TOC-L01",
+    "title": "Heneb (HER) · reply of 2026-10-29",
+    "date": {
+     "display": "2026-10-29",
+     "sort": "2026-10-29",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Heneb (HER)",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-10-29"
+    },
+    "evidence": [
+     "EV-0372"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Heneb (HER)",
+     "negative_date": "2026-10-29",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "As you will note it does not contain information likely to be helpful to your research, as such we are unable to take on the onerous task of sharing further entries with you 5.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "onerous",
+       "statute": "EIR reg 12(4)(b) manifestly unreasonable (burden limb, ICO guidance) / FOIA s.12 & s.14(1) burden — no exception actually cited; no advice and assistance offered (EIR reg 9 / FOIA s.16)",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L02",
+   "fingerprint": "119448b0885e31462577bb22e2b1341376ad0450b8c30104f397d3f47d8254c5",
+   "record": {
+    "id": "TOC-L02",
+    "title": "Heneb (HER) · reply of 2026-10-29",
+    "date": {
+     "display": "2026-10-29",
+     "sort": "2026-10-29",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Heneb (HER)",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-10-29"
+    },
+    "evidence": [
+     "EV-0372"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Heneb (HER)",
+     "negative_date": "2026-10-29",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "No information pertaining to your requests has been recovered. The HER does not record this information.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "not held / \"does not record\"",
+       "statute": "EIR reg 12(4)(a)",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L03",
+   "fingerprint": "cc9ac79d2f203cd610571c986a888086e89b3106a475c9cfa6e597b62247ae5b",
+   "record": {
+    "id": "TOC-L03",
+    "title": "Heneb (HER) · reply of 2026-10-28",
+    "date": {
+     "display": "2026-10-28",
+     "sort": "2026-10-28",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Heneb (HER)",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-10-28"
+    },
+    "evidence": [
+     "EV-0374"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Heneb (HER)",
+     "negative_date": "2026-10-28",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "The HER is a publicly available record.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "publicly available",
+       "statute": "EIR reg 6(1)(b) / FOIA s.21 — repeated across several complaint points as a substitute for an answer",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L04",
+   "fingerprint": "65ec2b770973c92286673f1b79707e148f04e75e3088d4577a0e214c33252502",
+   "record": {
+    "id": "TOC-L04",
+    "title": "Heneb (HER) · reply of 2026-10-28",
+    "date": {
+     "display": "2026-10-28",
+     "sort": "2026-10-28",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Heneb (HER)",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-10-28"
+    },
+    "evidence": [
+     "EV-0374"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Heneb (HER)",
+     "negative_date": "2026-10-28",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "For GDPR reasons we are unable to share information which identifies specific individuals.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "GDPR",
+       "statute": "EIR reg 13 / FOIA s.40(2) with UK GDPR Art 5(1)(a) — no exception or balancing test stated",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L05",
+   "fingerprint": "0e379102c92bbdef72393a26f53b33e7906a06be5da4325ec5e5e0c29c518d13",
+   "record": {
+    "id": "TOC-L05",
+    "title": "Heneb (HER) · reply of 2026-10-28",
+    "date": {
+     "display": "2026-10-28",
+     "sort": "2026-10-28",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Heneb (HER)",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-10-28"
+    },
+    "evidence": [
+     "EV-0374"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Heneb (HER)",
+     "negative_date": "2026-10-28",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "[quote held back for editorial review: it contains a word on the site's banned list]",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "not responsible / unable to investigate",
+       "statute": "responsibility disclaimer against the Welsh Ministers' statutory HER duty (Historic Environment (Wales) Act 2016, consolidated 2023), which Heneb delivers; EIR reg 12(4)(a) not engaged",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": [
+      "a word on the site's banned list"
+     ]
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L06",
+   "fingerprint": "4612307de53d941cf749a3425db76b2958f8df582234ba812eeeeed8321bdae9",
+   "record": {
+    "id": "TOC-L06",
+    "title": "Heneb (HER) · reply of 2026-10-28",
+    "date": {
+     "display": "2026-10-28",
+     "sort": "2026-10-28",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Heneb (HER)",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-10-28"
+    },
+    "evidence": [
+     "EV-0374"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Heneb (HER)",
+     "negative_date": "2026-10-28",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "This is a matter for you to take up with Amgueddfa Cymru.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "redirection (\"a matter for you to take up with\")",
+       "statute": "EIR reg 10 (transfer) / FOIA s.45 Code of Practice — no transfer made",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L07",
+   "fingerprint": "b38cf762f25912ce0d30dbf36714dfadcca6554b0dc27c0ede51bd81422ca52f",
+   "record": {
+    "id": "TOC-L07",
+    "title": "Heneb (HER) · reply of 2026-10-28",
+    "date": {
+     "display": "2026-10-28",
+     "sort": "2026-10-28",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Heneb (HER)",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-10-28"
+    },
+    "evidence": [
+     "EV-0374"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Heneb (HER)",
+     "negative_date": "2026-10-28",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "For the sake of clarity, Heneb are unable to review the 1990 evaluation as you propose.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "unable to review",
+       "statute": "complaint-handling refusal; EIR reg 11 (reconsideration) if the request is environmental",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L08",
+   "fingerprint": "6a15705798afbf80685d9d224509f9fd65357df6200be8fdab70f5f0520d7102",
+   "record": {
+    "id": "TOC-L08",
+    "title": "Welsh Government / Cadw · reply of 2026-10-19",
+    "date": {
+     "display": "2026-10-19",
+     "sort": "2026-10-19",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Welsh Government / Cadw",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-10-19"
+    },
+    "evidence": [
+     "EV-0494"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Welsh Government / Cadw",
+     "negative_date": "2026-10-19",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "Accordingly, Welsh Government is refusing your request under section 14(2) of the Freedom of Information Act 2000, which provides that a public authority is not obliged to comply with a request if it is a repeated request made by the same person, where it is substantially similar to a previous request and a reasonable interval has not elapsed.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "repeated request",
+       "statute": "FOIA s.14(2) — internal review requested 29 Oct 2026; outcome not yet seen",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L09",
+   "fingerprint": "02134ea01fef999e82804f2fc5d3aeda21286a76b533129bcd8592fed6564e55",
+   "record": {
+    "id": "TOC-L09",
+    "title": "Welsh Government / Cadw · reply of 2026-07-29",
+    "date": {
+     "display": "2026-07-29",
+     "sort": "2026-07-29",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Welsh Government / Cadw",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-07-29"
+    },
+    "evidence": [
+     "EV-0489"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Welsh Government / Cadw",
+     "negative_date": "2026-07-29",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "However, I can confirm that all records were checked for the information you requested and we hold no further information or a record of the destruction.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "no record of destruction",
+       "statute": "Lord Chancellor's s.46 Code of Practice on records management; FOIA s.77 if records altered/destroyed after request",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L10",
+   "fingerprint": "1834fbd863d80728af8844f1b2c5da33ee2212350e2bda1dbd4f550b7f1ad323",
+   "record": {
+    "id": "TOC-L10",
+    "title": "HM Land Registry · reply of 2026-03-12 to 2026-03-13",
+    "date": {
+     "display": "2026-03-12 to 2026-03-13",
+     "sort": "2026-03-12",
+     "precision": "range"
+    },
+    "provenance": {
+     "holder": "HM Land Registry",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-03-12 to 2026-03-13"
+    },
+    "evidence": [
+     "EV-0350"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "HM Land Registry",
+     "negative_date": "2026-03-12 to 2026-03-13",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "Dear Requester In order to proceed with your request we require some further information: * Please provide the title number in which you require this information for You may need to apply for a Search of the Index Map to find out if a specific property or area of land is registered and, if it is, the title number(s) of that land. Once you have sufficiently clarified the relevant land in which you would like this information for, we will proceed with your request.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "clarification demand (title number) — clock reset",
+       "statute": "FOIA s.1(3) / EIR reg 9(2)–(4): clock stops pending clarification; s.16/reg 9 advice duty",
+       "note": ""
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L11",
+   "fingerprint": "3a195155c0e9770e34ceac363cb37835fa0ec9b0db504465996f10655c52a8fb",
+   "record": {
+    "id": "TOC-L11",
+    "title": "HM Land Registry · reply of 2026-04-13",
+    "date": {
+     "display": "2026-04-13",
+     "sort": "2026-04-13",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "HM Land Registry",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-04-13"
+    },
+    "evidence": [
+     "EV-0350"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "HM Land Registry",
+     "negative_date": "2026-04-13",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "[earlier read of the 13 Apr reply; fragments] \"held within our registers that are open to public inspection … likely a refusal notice will be issued\"",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "register open to public inspection / refusal notice foreshadowed",
+       "statute": "FOIA s.21 (and Land Registration Act 2002 s.66) / EIR reg 6(1)(b)",
+       "note": ""
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L12",
+   "fingerprint": "fcbbc74640d91b4ab42a5722cb0016921b6203fe6f6e2ac9cf8a669ab9be0e88",
+   "record": {
+    "id": "TOC-L12",
+    "title": "HM Land Registry · reply of 2026-08-12 to 2026-09-17 (repeated automated notice)",
+    "date": {
+     "display": "2026-08-12 to 2026-09-17 (repeated automated notice)",
+     "sort": "2026-08-12",
+     "precision": "range"
+    },
+    "provenance": {
+     "holder": "HM Land Registry",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-08-12 to 2026-09-17 (repeated automated notice)"
+    },
+    "evidence": [],
+    "finding": {
+     "class": "language",
+     "institution": "HM Land Registry",
+     "negative_date": "2026-08-12 to 2026-09-17 (repeated automated notice)",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "We can no longer service the incoming emails or route such emails into our current system.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "technical obstruction — mailbox no longer serviced (automated, repeated Aug–Oct 2026)",
+       "statute": "FOIA s.8 (a written request received by email is valid); ICO guidance on requests to any monitored address",
+       "note": ""
+      }
+     ],
+     "open": true,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L13",
+   "fingerprint": "4e3035cc3f380d80b34d7961d336fb1967925f4f44203efa7ce392eb5fe84b03",
+   "record": {
+    "id": "TOC-L13",
+    "title": "Ministry of Justice / HMCTS · reply of 2026-08-24",
+    "date": {
+     "display": "2026-08-24",
+     "sort": "2026-08-24",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Ministry of Justice / HMCTS",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-08-24"
+    },
+    "evidence": [
+     "EV-0413"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Ministry of Justice / HMCTS",
+     "negative_date": "2026-08-24",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "No surviving court file relating to the proceedings specified in your request has been identified.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "no surviving records",
+       "statute": "s.46 Code of Practice; Public Records Act 1958 disposal",
+       "note": ""
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L14",
+   "fingerprint": "435e0feecbdafe0a266aecd79628099fef41d8ca27c7d4b2579e0b75044fa6a3",
+   "record": {
+    "id": "TOC-L14",
+    "title": "Glamorgan Archives · reply of 2026-09-30",
+    "date": {
+     "display": "2026-09-30",
+     "sort": "2026-09-30",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Glamorgan Archives",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-09-30"
+    },
+    "evidence": [
+     "EV-0335"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Glamorgan Archives",
+     "negative_date": "2026-09-30",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "Please accept our apologies for the delay in responding; we have recently been receiving a large number of enquiries.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "volume of enquiries (delay excuse)",
+       "statute": "FOIA s.10 / EIR reg 5(2) 20-working-day limit (if the enquiry was a formal request)",
+       "note": ""
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L15",
+   "fingerprint": "d2023a711002743b1833bdb00540acafb7cb8d523c60ce869b22d28c06c27541",
+   "record": {
+    "id": "TOC-L15",
+    "title": "PACAC (House of Commons committee) · reply of 2026-02-05",
+    "date": {
+     "display": "2026-02-05",
+     "sort": "2026-02-05",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "PACAC (House of Commons committee)",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-02-05"
+    },
+    "evidence": [
+     "EV-0428"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "PACAC (House of Commons committee)",
+     "negative_date": "2026-02-05",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "If we consider that your query is dealt with by the information below or is not in our remit we will not respond further.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "closing down (\"will not respond further\")",
+       "statute": "no FOIA duty engaged (committee correspondence); policy auto-reply",
+       "note": ""
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L16",
+   "fingerprint": "211387585a642204e4bb0e7ee8285ae80b26cac5d87536ba12f052bde176ab40",
+   "record": {
+    "id": "TOC-L16",
+    "title": "RCAHMW (Royal Commission) · reply of date not yet read",
+    "date": {
+     "display": "",
+     "sort": null,
+     "precision": "unknown"
+    },
+    "provenance": {
+     "holder": "RCAHMW (Royal Commission)",
+     "reference": "Correspondence held on file (not published)",
+     "date": ""
+    },
+    "evidence": [],
+    "finding": {
+     "class": "language",
+     "institution": "RCAHMW (Royal Commission)",
+     "negative_date": "",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "However, whilst our staff are passionate about the historic environment in Wales, as a body we are not responsible for enforcing planning or heritage legislation, safeguarding historic sites, nor do we act as a lobbying group.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "remit disclaimer (\"not responsible for enforcing\")",
+       "statute": "RCAHMW Royal Warrant remit; not an FOI exception",
+       "note": "Date not assigned: remit boilerplate appears verbatim in replies of 17 Nov 2025 and 22 May 2026; undatable honestly (assessed 19 Dec 2026)."
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  },
+  {
+   "id": "TOC-L17",
+   "fingerprint": "d462f25d8522c2dcd9eaf1fd139def20e69efc19719b7da3c64e8c0b048edbfd",
+   "record": {
+    "id": "TOC-L17",
+    "title": "Llandough Community Council · reply of 2026-06-14",
+    "date": {
+     "display": "2026-06-14",
+     "sort": "2026-06-14",
+     "precision": "day"
+    },
+    "provenance": {
+     "holder": "Llandough Community Council",
+     "reference": "Correspondence held on file (not published)",
+     "date": "2026-06-14"
+    },
+    "evidence": [
+     "EV-0388"
+    ],
+    "finding": {
+     "class": "language",
+     "institution": "Llandough Community Council",
+     "negative_date": "2026-06-14",
+     "positive_date": "",
+     "months_elapsed": null,
+     "email_volume": "",
+     "negative_quote": "The relevant web-link which shows the information held is : [web address removed] b) You are able to visit the Glamorgan Records Office in Cardiff by appointment and the web-link to find details of their location is: [web address removed] Section 21 of the Freedom of Information Act (FOIA) is an absolute exemption that allows public authorities to refuse a request if the requested information is already reasonably accessible to the applicant by other means.",
+     "positive_quote": "",
+     "positive_nature": "",
+     "trigger": "",
+     "disclosure_type": "",
+     "conduct": "",
+     "interim_disclosure": "",
+     "terms": [
+      {
+       "term": "reasonably accessible elsewhere (signposting to another body)",
+       "statute": "FOIA s.21 — applies only to information the council itself holds; information held by another body is s.1 \"not held\"",
+       "note": ""
+      }
+     ],
+     "open": false,
+     "held_back": []
+    },
+    "updated": "2026-12-19"
+   }
+  }
+ ],
+ "cited_records": [
+  {
+   "id": "EV-0295",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0298",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0324",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0335",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0350",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0371",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0372",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0374",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0375",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0388",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0413",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0428",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0432",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0442",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0460",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0488",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0489",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  },
+  {
+   "id": "EV-0494",
+   "payload": null,
+   "status": "pull full record from centre at next sync"
+  }
+ ]
+}
